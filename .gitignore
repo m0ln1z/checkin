@@ -1,0 +1,14 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# SPM
+.build/
+
+# Pods / Carthage
+Pods/
+Carthage/Build/
+
+.DS_Store
